@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Reading Test 6 - Practice</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #64748b;
+            --success: #22c55e;
+            --error: #ef4444;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+       .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+       .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+
+       .tab-btn {
+            padding: 10px 25px;
+            border: none;
+            background: #e2e8f0;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+       .tab-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+       .workspace {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            height: 80vh;
+        }
+
+       .passage-section,.question-section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            overflow-y: auto;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: var(--primary); border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+        h3 { margin-top: 25px; color: #334155; }
+
+       .question-block { margin-bottom: 25px; padding: 15px; border-left: 4px solid #e2e8f0; }
+       .question-block.correct { border-left-color: var(--success); background: #f0fdf4; }
+       .question-block.incorrect { border-left-color: var(--error); background: #fef2f2; }
+
+        input[type="text"] {
+            padding: 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            width: 200px;
+        }
+
+        select {
+            padding: 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+        }
+
+       .explanation {
+            display: none;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #475569;
+            font-style: italic;
+        }
+
+       .controls {
+            margin-top: 20px;
+            text-align: right;
+        }
+
+       .btn-submit {
+            padding: 12px 30px;
+            background: var(--success);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+       .btn-submit:hover { opacity: 0.9; }
+
+        @media (max-width: 1024px) {
+           .workspace { grid-template-columns: 1fr; height: auto; }
+           .passage-section { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IELTS Reading Practice: Test 6</h1>
+</header>
+
+<div class="container">
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showPassage(1)">Passage 1: Plague</button>
+        <button class="tab-btn" onclick="showPassage(2)">Passage 2: Mind Over Matter</button>
+        <button class="tab-btn" onclick="showPassage(3)">Passage 3: Aqueducts</button>
+    </div>
+
+    <div id="p1" class="workspace-wrapper">
+        <div class="workspace">
+            <div class="passage-section">
+                <h2>Plague</h2>
+                <p><strong>Paragraph A:</strong> The word 'plague', which is found in a whole variety of written sources from the Ancient World to the early modern period in Europe, just meant a terrible and sudden mass visitation. The modern use of the word 'plague' to denote a specific disease affecting human beings generally refers to 'bubonic plague', now known to be caused by the bacillus, Yersinia pestis...</p>
+                <p><strong>Paragraph B:</strong> People most commonly acquire plague when they are bitten by a flea that is infected with the plague bacterium. People can also become infected from direct contact with infected tissues or fluids while being in contact with people who are sick with or who have died from plague...</p>
+                <p><strong>Paragraph C:</strong> Plague started in ancient Egypt and then it divided and moved in one direction towards Alexandria and the rest of Egypt, and in the other direction, to Palestine on the borders of Egypt. From there it moved over the whole world, usually on the rats on boats...</p>
+                <p><strong>Paragraph D:</strong> By 1348 it was in London and soon in the rest of Europe. By 1353, it had more or less run its course in the rest of Europe, but the devastation was immense: recent estimates have put the number of dead across Europe at 50 million, out of a total European population of 80 million...</p>
+                <p><strong>Paragraph E:</strong> Contemporary medicine in the fourteenth century was initially overwhelmed by what was known as the Black Death and doctors usually agreed with popular opinion that it was no more than an expression of God's wrath...</p>
+                <p><strong>Paragraph F:</strong> Although epidemics recurred in Constantinople in 1778, killing 100,000 people, and in Cairo in 1791, with a death toll of 60,000, this was in effect the end of the plague pandemic in Europe...</p>
+                <p><strong>Paragraph G:</strong> This was not quite the end of the story, however. In the mid-nineteenth century, a pandemic of plague began in China and thence spread with trade across the globe. Approximately 13 million people died worldwide...</p>
+                <p><strong>Paragraph H:</strong> The history of plague raises a number of questions, including the relationship of epidemics to human activity, to war, to trade, to patterns of urban living and to the nature of urban society...</p>
+            </div>
+            <div class="question-section">
+                <h3>Questions 1-8: Matching Headings</h3>
+                <div class="question-block" data-ans="viii">
+                    1. Paragraph A: 
+                    <select class="q-input">
+                        <option value="">Choose...</option>
+                        <option value="i">i Modern Plague</option>
+                        <option value="ii">ii The Effects</option>
+                        <option value="iv">iv The Infection</option>
+                        <option value="v">v The Lessons to be Learned</option>
+                        <option value="vi">vi The Spread from its Origins</option>
+                        <option value="viii">viii The Name</option>
+                        <option value="x">x The Prevention</option>
+                        <option value="xi">xi The Early Medical Approach</option>
+                    </select>
+                    <div class="explanation">Giải thích: Đoạn A tập trung vào nguồn gốc và ý nghĩa của từ 'plague'. [1]</div>
+                </div>
+                <div class="question-block" data-ans="iv">
+                    2. Paragraph B: 
+                    <select class="q-input">
+                        <option value="">Choose...</option>
+                        <option value="i">i Modern Plague</option>
+                        <option value="ii">ii The Effects</option>
+                        <option value="iv">iv The Infection</option>
+                        <option value="v">v The Lessons to be Learned</option>
+                        <option value="vi">vi The Spread from its Origins</option>
+                        <option value="viii">viii The Name</option>
+                        <option value="x">x The Prevention</option>
+                        <option value="xi">xi The Early Medical Approach</option>
+                    </select>
+                    <div class="explanation">Giải thích: Mô tả các phương thức lây nhiễm (bọ chét, tiếp xúc, hô hấp). [1]</div>
+                </div>
+
+                <h3>Questions 9-13: Short Answer</h3>
+                <div class="question-block" data-ans="pneumonic plague">
+                    9. What type of plague can be passed on by breathing? <br>
+                    <input type="text" class="q-input">
+                    <div class="explanation">Đáp án: Pneumonic plague. Tìm thấy trong đoạn B. [1]</div>
+                </div>
+                <div class="question-block" data-ans="the coast">
+                    10. Where did new plague outbreaks usually start in a country? <br>
+                    <input type="text" class="q-input">
+                    <div class="explanation">Đáp án: The coast. Tìm thấy trong đoạn C. [1]</div>
+                </div>
+                <div class="controls">
+                    <button class="btn-submit" onclick="checkAnswers('p1')">Check Answers</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="p2" class="workspace-wrapper" style="display:none;">
+        <div class="workspace">
+            <div class="passage-section">
+                <h2>Mind Over Matter</h2>
+                <p>Literally, mind over matter would refer to psychokinesis, the capacity to move objects by mind power alone. There has never been any evidence that this is possible... The popularity, however, of 'alternative' cures in medicine is widespread... Most alternative medicines have no scientific basis...</p>
+                <p>'The Placebo Effect' refers to an alleviation of symptoms due to the belief that one is being treated and the expectation that one will get better. Placebos range from dummy pills and sham surgery to encouraging words...</p>
+                <p>Individuals who respond most to placebos are high in optimism... negative life events such as divorce can have negative health consequences. Research has found that patients who had suffered neglect or maltreatment when younger are at greater risk of their disease returning when they face a major current stressful event...</p>
+            </div>
+            <div class="question-section">
+                <h3>Questions 14-19: YES/NO/NOT GIVEN</h3>
+                <div class="question-block" data-ans="NO">
+                    14. True psychokinesis was first displayed at the start of the 20th century.
+                    <select class="q-input">
+                        <option value="">Choose...</option>
+                        <option value="YES">YES</option>
+                        <option value="NO">NO</option>
+                        <option value="NOT GIVEN">NOT GIVEN</option>
+                    </select>
+                    <div class="explanation">Giải thích: Văn bản nói chưa bao giờ có bằng chứng cho điều này. [1, 2]</div>
+                </div>
+                <div class="question-block" data-ans="YES">
+                    15. The majority of alternative medicine has no proper medical foundation.
+                    <select class="q-input">
+                        <option value="">Choose...</option>
+                        <option value="YES">YES</option>
+                        <option value="NO">NO</option>
+                        <option value="NOT GIVEN">NOT GIVEN</option>
+                    </select>
+                    <div class="explanation">Giải thích: Tác giả khẳng định "Most alternative medicines have no scientific basis". [1, 2]</div>
+                </div>
+
+                <h3>Questions 20-23: Multiple Choice</h3>
+                <div class="question-block" data-ans="A">
+                    20. Placebos are more effective: <br>
+                    A. with people with a positive frame of mind <br>
+                    B. when administered on a regular basis <br>
+                    C. with people who are extremely suggestible <br>
+                    <select class="q-input">
+                        <option value="">Select...</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                    </select>
+                    <div class="explanation">Đáp án: A (người lạc quan). [1, 2]</div>
+                </div>
+                <div class="controls">
+                    <button class="btn-submit" onclick="checkAnswers('p2')">Check Answers</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="p3" class="workspace-wrapper" style="display:none;">
+        <div class="workspace">
+            <div class="passage-section">
+                <h2>Aqueducts</h2>
+                <p>In antiquity, aqueducts were a means to transport water... It is the Romans who rightly gained celebrity as the aqueduct builders par excellence... Roman aqueducts supplied towns with water to meet not only basic needs, but also those of large public baths...</p>
+                <p>The Roman invention of the arch allowed for the construction of large-span structures... Another innovation was the inverted siphon. As the water ran down the valley, the momentum gained could drive the water up the opposite side...</p>
+                <p>One of the most significant aqueducts ran for 106 kilometres (Qanat Firaun) to Gadara... The aqueduct was covered the whole way to protect water from animals and evaporation...</p>
+            </div>
+            <div class="question-section">
+                <h3>Questions 27-31: Summary Completion</h3>
+                <div class="question-block" data-ans="basic needs">
+                    27. Roman aqueducts supplied water for the _______ of settlements. <br>
+                    <input type="text" class="q-input">
+                    <div class="explanation">Đáp án: Basic needs. Đoạn 2. [1]</div>
+                </div>
+                <div class="question-block" data-ans="land contours">
+                    28. Aqueducts ran along the ground and followed _______. <br>
+                    <input type="text" class="q-input">
+                    <div class="explanation">Đáp án: Land contours. Đoạn 3. [1]</div>
+                </div>
+
+                <h3>Questions 35-40: TRUE/FALSE/NOT GIVEN</h3>
+                <div class="question-block" data-ans="FALSE">
+                    35. The city of Gadara still benefits from water brought by Romans.
+                    <select class="q-input">
+                        <option value="">Choose...</option>
+                        <option value="TRUE">TRUE</option>
+                        <option value="FALSE">FALSE</option>
+                        <option value="NOT GIVEN">NOT GIVEN</option>
+                    </select>
+                    <div class="explanation">Giải thích: Gadara là thành phố "has disappeared". [1]</div>
+                </div>
+                <div class="controls">
+                    <button class="btn-submit" onclick="checkAnswers('p3')">Check Answers</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showPassage(n) {
+        document.querySelectorAll('.workspace-wrapper').forEach(el => el.style.display = 'none');
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        document.getElementById('p' + n).style.display = 'block';
+        document.querySelectorAll('.tab-btn')[n-1].classList.add('active');
+    }
+
+    function checkAnswers(containerId) {
+        const container = document.getElementById(containerId);
+        const questions = container.querySelectorAll('.question-block');
+        
+        questions.forEach(q => {
+            const input = q.querySelector('.q-input');
+            const correctAns = q.getAttribute('data-ans').toLowerCase();
+            const userAns = input.value.toLowerCase().trim();
+            const explanation = q.querySelector('.explanation');
+
+            if (userAns === correctAns) {
+                q.classList.add('correct');
+                q.classList.remove('incorrect');
+            } else {
+                q.classList.add('incorrect');
+                q.classList.remove('correct');
+            }
+            explanation.style.display = 'block';
+        });
+        
+        alert("Đã kiểm tra xong! Bạn có thể xem giải thích chi tiết dưới mỗi câu hỏi.");
+    }
+</script>
+
+</body>
+</html>
